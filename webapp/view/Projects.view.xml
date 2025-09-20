@@ -1,0 +1,10 @@
+<mvc:View controllerName="ssc.controller.Projects" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page title="Projects">
+    <content>
+      <List headerText="Our Projects">
+        <StandardListItem title="Residential Complex" description="Delivered in 2022"/>
+        <StandardListItem title="Corporate Office" description="Completed in 2023"/>
+      </List>
+    </content>
+  </Page>
+</mvc:View>

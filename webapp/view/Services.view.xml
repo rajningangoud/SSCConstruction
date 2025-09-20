@@ -1,0 +1,11 @@
+<mvc:View controllerName="ssc.controller.Services" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page title="Our Services">
+    <content>
+      <List>
+        <StandardListItem title="Residential Construction"/>
+        <StandardListItem title="Commercial Projects"/>
+        <StandardListItem title="Renovation & Interiors"/>
+      </List>
+    </content>
+  </Page>
+</mvc:View>

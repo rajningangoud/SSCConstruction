@@ -1,0 +1,19 @@
+<mvc:View controllerName="ssc.controller.Home" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page title="SS Constructions - Home">
+    <content>
+      <VBox class="sapUiSmallMargin">
+        <ObjectHeader title="Welcome to SS Constructions" intro="Building Dreams Since 2008"/>
+        <HBox>
+          <VBox>
+            <ObjectNumber number="{data>/stats/projects}" unit="Projects"/>
+            <ObjectNumber number="{data>/stats/clients}" unit="Clients"/>
+            <ObjectNumber number="{data>/stats/years}" unit="Years"/>
+          </VBox>
+        </HBox>
+        <List headerText="Testimonials" items="{testimonials>/}">
+          <StandardListItem title="{testimonials>name}" description="{testimonials>text}"/>
+        </List>
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>

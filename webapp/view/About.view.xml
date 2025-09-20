@@ -1,0 +1,7 @@
+<mvc:View controllerName="ssc.controller.About" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page title="About Us">
+    <content>
+      <Text text="We are a leading construction company delivering quality projects for over 15 years."/>
+    </content>
+  </Page>
+</mvc:View>

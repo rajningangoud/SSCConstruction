@@ -1,0 +1,16 @@
+<mvc:View controllerName="ssc.controller.Contact" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page title="Contact Us">
+    <content>
+      <VBox class="sapUiSmallMargin">
+        <Input placeholder="Your Name"/>
+        <Input placeholder="Your Email"/>
+        <TextArea placeholder="Your Message"/>
+        <Button text="Submit" type="Emphasized" press="onSubmit"/>
+        <List headerText="Our Offices">
+          <StandardListItem title="Bangalore Office" description="MG Road, Bangalore"/>
+          <StandardListItem title="Bagalkot Office" description="Main Street, Bagalkot"/>
+        </List>
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>
