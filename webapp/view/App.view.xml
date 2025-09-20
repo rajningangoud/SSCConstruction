@@ -1,0 +1,3 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="ss.controller.App">
+  <App id="app"><pages></pages></App>
+</mvc:View>

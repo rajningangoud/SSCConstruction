@@ -1,0 +1,43 @@
+{
+  "sap.app": {
+    "id": "ss",
+    "type": "application",
+    "title": "SS Constructions",
+    "description": "Landing Page replica in SAPUI5"
+  },
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "ss.view.App",
+      "type": "XML",
+      "id": "app"
+    },
+    "dependencies": { "libs": { "sap.m": {} } },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "ss.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "bypassed": { "target": "home" },
+        "async": true
+      },
+      "routes": [
+        { "pattern": "", "name": "home", "target": "home" },
+        { "pattern": "about", "name": "about", "target": "about" },
+        { "pattern": "services", "name": "services", "target": "services" },
+        { "pattern": "portfolio", "name": "portfolio", "target": "portfolio" },
+        { "pattern": "projects", "name": "projects", "target": "projects" },
+        { "pattern": "contact", "name": "contact", "target": "contact" }
+      ],
+      "targets": {
+        "home": { "viewName": "Home" },
+        "about": { "viewName": "About" },
+        "services": { "viewName": "Services" },
+        "portfolio": { "viewName": "Portfolio" },
+        "projects": { "viewName": "Projects" },
+        "contact": { "viewName": "Contact" }
+      }
+    }
+  }
+}

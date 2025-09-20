@@ -1,0 +1,11 @@
+{
+  "name": "sscconstruction-multiview",
+  "version": "1.0.0",
+  "description": "SAPUI5 multi-view project for SSC Constructions",
+  "scripts": {
+    "start": "ui5 serve -o index.html"
+  },
+  "dependencies": {
+    "@ui5/cli": "^4.0.26"
+  }
+}

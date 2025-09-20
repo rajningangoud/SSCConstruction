@@ -1,0 +1,1 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="ss.controller.Portfolio"><Page title="Portfolio Page"><content><Text text="This is the Portfolio page."/></content></Page></mvc:View>
